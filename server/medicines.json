@@ -1,0 +1,23 @@
+[
+  {
+    "id": 101,
+    "name": "Paracetamol",
+    "price": 10,
+    "units": 50,
+    "expiry": 45870
+  },
+  {
+    "id": 102,
+    "name": "Azithromycin",
+    "price": 25,
+    "units": 30,
+    "expiry": 45792
+  },
+  {
+    "id": 103,
+    "name": "Ibuprofen",
+    "price": 15,
+    "units": 40,
+    "expiry": 45656
+  }
+]
